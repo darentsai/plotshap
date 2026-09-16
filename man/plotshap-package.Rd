@@ -9,7 +9,7 @@
 Visualization functions for SHAP values, including bar plot of feature importance, heat map of interaction importance, SHAP summary plot, SHAP waterfall plot, and SHAP dependence plot.
 }
 \author{
-\strong{Maintainer}: Darren Tsai \email{darrentsai1222@gmail.com} (\href{https://orcid.org/0000-0003-1372-4473}{ORCID})
+\strong{Maintainer}: Dai-Rong Tsai \email{darrentsai1222@gmail.com} (\href{https://orcid.org/0000-0003-1372-4473}{ORCID})
 
 }
 \keyword{internal}
