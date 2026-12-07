@@ -37,3 +37,7 @@ You can install the development version of `{plotshap}` from GitHub with:
 #| eval: false
 pak::pak("darentsai/plotshap")
 ```
+
+## Examples
+
+- [Explaining an XGBoost Prognostic Model for Pancreatic Cancer](https://darentsai.github.io/SurvPancreas/analysis1)
